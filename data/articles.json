@@ -1,5 +1,17 @@
 [
   {
+    "title": "Qwen4 Is Finally Open: Slower Than Qwen3.6, Better on My Coding Test",
+    "link": "https://pub.towardsai.net/qwen4-is-finally-open-slower-than-qwen3-6-better-on-my-coding-test-4d6bba1d3fc2",
+    "date": "2026-12-05",
+    "subtitle": "Nearly the same VRAM as Qwen3.6–35B-A3B at 32K, same cards, same tests. Qwen4 generates 10–30% slower and scores better on my coding test in all six configurations. With thinking at its lowest setting it passed all 24 coding runs in four minutes; Qwen3.6, thinking, took 37 minutes for 18."
+  },
+  {
+    "title": "Qwen4 on a 2014 Xeon Reaches 104 Tokens per Second: Strata Against llama.cpp",
+    "link": "https://pub.towardsai.net/qwen4-on-a-2014-xeon-reaches-104-tokens-per-second-strata-against-llama-cpp-ddd9c08c1a5d",
+    "date": "2026-12-05",
+    "subtitle": "On two 12 GB GPUs, Strata read a 248K-token prompt in 93 seconds versus 289 for llama.cpp, then generated at 75 versus 21 tokens per second. With a 1M-token window configured, I tested it up to 504K."
+  },
+  {
     "title": "Inkling 2 Mini: A €250 GPU From 2017 vs a €990 RTX 4070",
     "link": "https://pub.towardsai.net/inkling-2-mini-a-250-gpu-from-2017-vs-a-990-rtx-4070-2f56db63e836",
     "date": "2026-12-04",
