@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Levels by Construction: Modules, Deadlines and Phase Composition in Glider Syntheses of Conway's Game of Life · Gian Luca Bailo</title>
+  <meta name="description" content="Preprint by Gian Luca Bailo (December 2026). Glider syntheses in Conway&#x27;s Game of Life as an exact test bed for levels of organization: modules, deadlines and phase composition.">
+
+  <!-- Bibliographic data for Google Scholar (Highwire Press tags) -->
+  <meta name="citation_title" content="Levels by Construction: Modules, Deadlines and Phase Composition in Glider Syntheses of Conway&#x27;s Game of Life">
+  <meta name="citation_author" content="Bailo, Gian Luca">
+  <meta name="citation_publication_date" content="2026/12/11">
+  <meta name="citation_online_date" content="2026/12/11">
+  <meta name="citation_doi" content="10.5281/zenodo.25080519">
+  <meta name="citation_language" content="en">
+  <meta name="citation_keywords" content="Conway&#x27;s Game of Life; cellular automata; glider synthesis; levels of organization; emergence; modularity; Gosper glider gun; coarse-graining">
+  <meta name="citation_abstract_html_url" content="https://www.dexmac.com/papers/levels-by-construction/">
+  <meta name="citation_pdf_url" content="https://www.dexmac.com/papers/levels-by-construction/levels_by_construction.pdf">
+
+  <meta property="og:title" content="Levels by Construction: Modules, Deadlines and Phase Composition in Glider Syntheses of Conway&#x27;s Game of Life">
+  <meta property="og:description" content="Preprint by Gian Luca Bailo, December 2026. Abstract, PDF and how to cite.">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://www.dexmac.com/papers/levels-by-construction/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Levels by Construction: Modules, Deadlines and Phase Composition in Glider Syntheses of Conway's Game of Life",
+    "author": {
+      "@type": "Person",
+      "name": "Gian Luca Bailo",
+      "url": "https://www.dexmac.com/"
+    },
+    "datePublished": "2026-12-11",
+    "inLanguage": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://www.dexmac.com/papers/levels-by-construction/",
+    "sameAs": "https://doi.org/10.5281/zenodo.25080519",
+    "encoding": {
+      "@type": "MediaObject",
+      "contentUrl": "https://www.dexmac.com/papers/levels-by-construction/levels_by_construction.pdf",
+      "encodingFormat": "application/pdf"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script>
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">~/dexmac</a>
+    <nav>
+      <a href="/#projects">Projects</a>
+      <a href="/#writing">Writing</a>
+      <a href="/#photography">Photography</a>
+      <a href="/#links">Links</a>
+      <button class="theme" type="button" aria-label="Switch light or dark theme" title="Light / dark"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    </nav>
+  </header>
+
+  <main>
+    <article class="paper">
+      <p class="kicker">Preprint · December 2026</p>
+      <h1>Levels by Construction: Modules, Deadlines and Phase Composition in Glider Syntheses of Conway's Game of Life</h1>
+      <p class="byline">Gian Luca Bailo · Independent researcher, Recco (Genoa), Italy</p>
+      <p class="meta">Published 11 December 2026 on Zenodo · DOI <a href="https://doi.org/10.5281/zenodo.25080519">10.5281/zenodo.25080519</a> · CC BY 4.0</p>
+
+      <ul class="pills">
+        <li><a href="levels_by_construction.pdf">PDF (17 pages, 620 KB)</a></li>
+        <li><a href="https://zenodo.org/records/25080519">Zenodo record</a></li>
+        <li><a href="https://github.com/dexmac221/levels-by-construction">Code and data on GitHub</a></li>
+      </ul>
+
+      <h2 class="sub">Abstract</h2>
+      <p class="abstract">Glider syntheses in Conway's Game of Life build complex objects out of colliding gliders. Life engineers have long known that a glider aimed at a persistent intermediate can be delayed by any multiple of the intermediate's period without changing the result: a persistent intermediate lets the construction forget part of its own history. We turn this design rule into an analysis tool that measures which part is forgotten, for how long, and where the forgetting fails, and we use it as an exact test bed for levels of organization. Given a synchronous ("all at once") synthesis, an algorithm finds the minimal sets of gliders that settle, in isolation, into a periodic object that also appears in the reference run (modules). It measures each module's deadline by inserting its finished product at later and later times, and predicts the outcome of timing perturbations by composing simple congruences level by level. Only the perturbed modules are evolved, each in isolation; the full perturbed synthesis is never evolved to make a prediction.</p>
+      <ul class="abstract">
+        <li>Gosper gun. In the 10-glider synthesis the two block-forming pairs tolerate common delays of up to 60 and 65 generations, the six queen-bee gliders tolerate every joint delay tested, and the block deadlines shift exactly with the queen-bee delay. In the 8-glider synthesis the algorithm finds no module under its criterion, and none of 2,036 pair perturbations succeeds. On these development benchmarks the predictor makes 0 errors in 5,270 predictions.</li>
+        <li>Period-2 intermediates (16 three-glider recipes): the phase rule holds in all 14,118 cases, and every error sits at a deadline (0.3&ndash;0.7%). On collision classes held out from development, the predictor with a construction-site check makes 29 errors in 10,587 cases.</li>
+        <li>Chains of intermediates of periods 1, 2, 3, 15 and 30 (blocks, blinkers, pulsar, pentadecathlon, gun core): the tolerated delays form the lattice predicted by phase congruences between consecutive levels, with density 1/&prod;p, including the least-common-multiple structure seen by a glider that reads two oscillators. Five of 5,587 predictions disagree with the fixed-time outcome; in two of them the predicted product does form, but after the observation time.</li>
+      </ul>
+      <p class="abstract">The errors show where the abstraction ends. Near a deadline, two runs that are equivalent at the higher level can still differ, because a later glider crosses the region where the intermediate is still being built; inserting a finished product cannot see this. We also report a tolerance that no module explains: delaying one queen bee by exactly one gun period gives, from generation 58 on, the same run cell by cell, because two different transients merge.</p>
+
+      <h2 class="sub">How to cite</h2>
+      <pre>@misc{bailo2026levelsbyconstruction,
+  author    = {Bailo, Gian Luca},
+  title     = {Levels by Construction: Modules, Deadlines and Phase Composition in Glider Syntheses of Conway's Game of Life},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.25080519},
+  url       = {https://doi.org/10.5281/zenodo.25080519}
+}</pre>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 Gian Luca Bailo · <a href="/">www.dexmac.com</a> · no cookies</p>
+  </footer>
+
+  <script src="../../script.js"></script>
+  <!-- Visit counter: GoatCounter, no cookies, no personal data -->
+  <script data-goatcounter="https://dexmac.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

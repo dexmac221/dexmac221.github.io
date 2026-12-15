@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Said but Not Done: How History Format and Competing Obligations Drive Unexecuted Actions in Tool-Using LLM Agents · Gian Luca Bailo</title>
+  <meta name="description" content="Preprint by Gian Luca Bailo (December 2026). Why tool-using LLM agents announce an act and send no command: replayed real contexts show that how the history stores the agent&#x27;s past acts is the strongest lever.">
+
+  <!-- Bibliographic data for Google Scholar (Highwire Press tags) -->
+  <meta name="citation_title" content="Said but Not Done: How History Format and Competing Obligations Drive Unexecuted Actions in Tool-Using LLM Agents">
+  <meta name="citation_author" content="Bailo, Gian Luca">
+  <meta name="citation_publication_date" content="2026/12/14">
+  <meta name="citation_online_date" content="2026/12/14">
+  <meta name="citation_doi" content="10.5281/zenodo.25193554">
+  <meta name="citation_language" content="en">
+  <meta name="citation_keywords" content="tool-using agents; LLM agents; tool calling; unexecuted actions; conversation history">
+  <meta name="citation_abstract_html_url" content="https://www.dexmac.com/papers/said-but-not-done/">
+  <meta name="citation_pdf_url" content="https://www.dexmac.com/papers/said-but-not-done/said_but_not_done.pdf">
+
+  <meta property="og:title" content="Said but Not Done: How History Format and Competing Obligations Drive Unexecuted Actions in Tool-Using LLM Agents">
+  <meta property="og:description" content="Preprint by Gian Luca Bailo, December 2026. Abstract, PDF and how to cite.">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://www.dexmac.com/papers/said-but-not-done/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "Said but Not Done: How History Format and Competing Obligations Drive Unexecuted Actions in Tool-Using LLM Agents",
+    "author": {
+      "@type": "Person",
+      "name": "Gian Luca Bailo",
+      "url": "https://www.dexmac.com/"
+    },
+    "datePublished": "2026-12-14",
+    "inLanguage": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://www.dexmac.com/papers/said-but-not-done/",
+    "sameAs": "https://doi.org/10.5281/zenodo.25193554",
+    "encoding": {
+      "@type": "MediaObject",
+      "contentUrl": "https://www.dexmac.com/papers/said-but-not-done/said_but_not_done.pdf",
+      "encodingFormat": "application/pdf"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script>
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">~/dexmac</a>
+    <nav>
+      <a href="/#projects">Projects</a>
+      <a href="/#writing">Writing</a>
+      <a href="/#photography">Photography</a>
+      <a href="/#links">Links</a>
+      <button class="theme" type="button" aria-label="Switch light or dark theme" title="Light / dark"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    </nav>
+  </header>
+
+  <main>
+    <article class="paper">
+      <p class="kicker">Preprint · December 2026</p>
+      <h1>Said but Not Done: How History Format and Competing Obligations Drive Unexecuted Actions in Tool-Using LLM Agents</h1>
+      <p class="byline">Gian Luca Bailo · Independent researcher, Recco (Genoa), Italy</p>
+      <p class="meta">Published 14 December 2026 on Zenodo · DOI <a href="https://doi.org/10.5281/zenodo.25193554">10.5281/zenodo.25193554</a> · CC BY 4.0</p>
+
+      <ul class="pills">
+        <li><a href="said_but_not_done.pdf">PDF (22 pages, 482 KB)</a></li>
+        <li><a href="https://zenodo.org/records/25193554">Zenodo record</a></li>
+        <li><a href="https://github.com/dexmac221/saydo">Harness on GitHub</a></li>
+      </ul>
+
+      <h2 class="sub">Abstract</h2>
+      <p class="abstract">Agents that act through tools sometimes announce an action (&ldquo;done, set to thirty minutes&rdquo;, &ldquo;looking now&rdquo;) and emit no call. Work on the causes of this known failure has pointed to the tool interface; no study has varied what the agent rereads of itself. We isolate causes in two LLM agents running for months in a private home, replaying real contexts (35k&ndash;129k tokens) on copies of their stores, one factor at a time, and measuring the model's first output before any repair; 266 of the 269 failing replies closed the turn, so no later round would have made the act. With the obligation restated at the end of the turn, no effect of context length was detected under the tested conditions (96% compliance at 104k and at 31k tokens); a second obligation in the same place lowered compliance to 71%. The strongest lever was how the history represents the agent's past acts. With past replies stored without their commands, 11 of 68 replies announced a pace and sent no command; restoring the commands reduced the observed count to zero (0 of 136). Under an in-house text protocol, ten models left an announced act undone in 0 to 21 of 72 replies. Native tool calls over a text history made things worse (25 and 27 of 72 in two models); converting the history to calls and results reduced the count to 0 and 2. A replication on a synthetic household, with criteria fixed in advance, reproduced the history effect in one of four models; the competing-obligation effect did not replicate there, and went the other way in two models (significantly in one). How an agent's memory represents its own acts is a behavioural variable, not only a matter of context management. We release the harness.</p>
+
+      <h2 class="sub">Related papers</h2>
+      <ul class="abstract">
+        <li>This paper continues <a href="../toward-insociety/">Toward Insociety: Two Persistent LLM Agents in a Family Home, with a Distributed Body and an AR Avatar</a>.</li>
+      </ul>
+
+      <h2 class="sub">How to cite</h2>
+      <pre>@misc{bailo2026saidbutnotdone,
+  author    = {Bailo, Gian Luca},
+  title     = {Said but Not Done: How History Format and Competing Obligations Drive Unexecuted Actions in Tool-Using LLM Agents},
+  year      = {2026},
+  month     = dec,
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.25193554},
+  url       = {https://doi.org/10.5281/zenodo.25193554}
+}</pre>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 Gian Luca Bailo · <a href="/">www.dexmac.com</a> · no cookies</p>
+  </footer>
+
+  <script src="../../script.js"></script>
+  <!-- Visit counter: GoatCounter, no cookies, no personal data -->
+  <script data-goatcounter="https://dexmac.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
