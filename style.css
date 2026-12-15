@@ -150,12 +150,20 @@ h1 { font-size: clamp(40px, 7vw, 64px); line-height: 1.05; margin: 0 0 22px; let
 .linklist a { font-family: var(--mono); font-size: 15px; }
 .linklist em { color: var(--ink-3); }
 
+/* Paper pages (papers/NAME/index.html) */
+.paper { padding: 64px 0 56px; max-width: 760px; }
+.paper h1 { font-size: clamp(30px, 4.6vw, 42px); line-height: 1.12; margin: 0 0 16px; letter-spacing: -0.02em; }
+.paper .byline { font-size: 18px; color: var(--ink-2); margin: 0 0 4px; }
+.paper .meta { font: 13.5px var(--mono); color: var(--ink-3); margin: 0 0 24px; }
+.paper .abstract { color: var(--ink-2); font-size: 16.5px; margin: 0; }
+.paper pre { background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; overflow-x: auto; font: 13px/1.5 var(--mono); margin: 0; }
+
 footer { max-width: 980px; margin: 0 auto; padding: 32px 16px 48px; color: var(--ink-3); font-size: 14px; }
 
 @media (max-width: 640px) {
   body { font-size: 16px; }
   nav { gap: 14px; font-size: 14px; }
-  nav a[href="#links"] { display: none; }
+  nav a[href="#links"], nav a[href="/#links"] { display: none; }
   .hero { padding: 56px 0 44px; }
   .lead { font-size: 18px; }
   .entries li { grid-template-columns: 1fr; gap: 2px; }

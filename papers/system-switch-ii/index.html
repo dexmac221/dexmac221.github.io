@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>System Switch II: What to Defer and What to Teach · Gian Luca Bailo</title>
+  <meta name="description" content="Preprint by Gian Luca Bailo (November 2026): what a slow reasoning model does with the decisions a fast typed-decision model defers to it in Doom, and whether its answers are better used at once or as training.">
+
+  <!-- Bibliographic data for Google Scholar (Highwire Press tags) -->
+  <meta name="citation_title" content="System Switch II: What to Defer and What to Teach">
+  <meta name="citation_author" content="Bailo, Gian Luca">
+  <meta name="citation_publication_date" content="2026/11/30">
+  <meta name="citation_online_date" content="2026/11/30">
+  <meta name="citation_doi" content="10.5281/zenodo.24686871">
+  <meta name="citation_language" content="en">
+  <meta name="citation_keywords" content="learning to defer; selective prediction; System 1 / System 2; model routing; ViZDoom; small language models; knowledge distillation; decision agents">
+  <meta name="citation_abstract_html_url" content="https://www.dexmac.com/papers/system-switch-ii/">
+  <meta name="citation_pdf_url" content="https://www.dexmac.com/papers/system-switch-ii/SystemSwitchII_v1.pdf">
+
+  <meta property="og:title" content="System Switch II: What to Defer and What to Teach">
+  <meta property="og:description" content="Preprint by Gian Luca Bailo, November 2026. Abstract, PDF and how to cite.">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://www.dexmac.com/papers/system-switch-ii/">
+  <link rel="icon" href="../../favicon.svg" type="image/svg+xml">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ScholarlyArticle",
+    "headline": "System Switch II: What to Defer and What to Teach",
+    "author": { "@type": "Person", "name": "Gian Luca Bailo", "url": "https://www.dexmac.com/" },
+    "datePublished": "2026-11-30",
+    "inLanguage": "en",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "url": "https://www.dexmac.com/papers/system-switch-ii/",
+    "sameAs": "https://doi.org/10.5281/zenodo.24686871",
+    "encoding": { "@type": "MediaObject", "contentUrl": "https://www.dexmac.com/papers/system-switch-ii/SystemSwitchII_v1.pdf", "encodingFormat": "application/pdf" }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../../style.css">
+  <script>
+    try { const t = localStorage.getItem("theme"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+  </script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">~/dexmac</a>
+    <nav>
+      <a href="/#projects">Projects</a>
+      <a href="/#writing">Writing</a>
+      <a href="/#photography">Photography</a>
+      <a href="/#links">Links</a>
+      <button class="theme" type="button" aria-label="Switch light or dark theme" title="Light / dark"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2"/><path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor"/></svg></button>
+    </nav>
+  </header>
+
+  <main>
+    <article class="paper">
+      <p class="kicker">Preprint · November 2026</p>
+      <h1>System Switch II: What to Defer and What to Teach</h1>
+      <p class="byline">Gian Luca Bailo · Independent researcher, Recco (Genoa), Italy</p>
+      <p class="meta">Published 30 November 2026 on Zenodo · DOI <a href="https://doi.org/10.5281/zenodo.24686871">10.5281/zenodo.24686871</a> · CC BY 4.0</p>
+
+      <ul class="pills">
+        <li><a href="SystemSwitchII_v1.pdf">PDF (19 pages, 392 KB)</a></li>
+        <li><a href="https://zenodo.org/records/24686871">Zenodo record</a></li>
+        <li><a href="https://github.com/dexmac221/system-switch">Code on GitHub</a></li>
+        <li><a href="https://huggingface.co/datasets/dexmac/system-switch-ii">Data on Hugging Face</a></li>
+      </ul>
+
+      <h2 class="sub">Abstract</h2>
+      <p class="abstract">A fast typed-decision model can hand a decision to a slower reasoning model when a gate opens. An earlier paper studied this switch in Doom with a gate on the fast model&rsquo;s confidence. This paper asks what the slow model does with the decisions it receives, and whether its answers are better used at once or as training. We report four results, on the earlier paper&rsquo;s held-out questions and on new games. (i) The questions an actor defers are not average questions for the thinker. Behind five of nine zero-shot actors the thinker is 8&ndash;20 points less accurate on the deferred questions than overall; behind the zero-shot actor with the most informative confidence it fixes 82 errors and introduces 9. The gain of deferral follows how well the actor&rsquo;s confidence separates its right from its wrong answers, not its calibration (rank correlations 0.83 and 0.17). (ii) A gate trained to predict where the thinker will fix the actor raises accuracy at 30% deferred by 4.5 points [2.2, 7.0] over the confidence gate on average over eleven actors, also for actors it has never seen; the gain comes from zero-shot actors whose confidence is weakly informative, and for the two actors trained on the task their own confidence does better. A one-line rule about a known bias of these actors does as well; the trained gate is ahead of the rule, by 3.8 points [2.0, 5.6], only with a thinker that breaks more answers than it fixes. (iii) Of the decision models released since, the most accurate gains nothing from confidence-gated deferral (&minus;0.5 points [&minus;4.1, 2.4]), where an older model of the same accuracy gains 13. Of two models with a built-in gate, which reason when unsure, the larger gains 4 points from always reasoning and the smaller nothing, and choosing where to reason by the model&rsquo;s own confidence is no better than chance; another model&rsquo;s built-in gate abstains on 437&ndash;440 of 440 questions. (iv) With the game paused, a language model labels the states at which the gate opens. A 0.4B student fine-tuned on one round of such labels and then playing alone reaches the exit of the level in 9&ndash;16 of 18 games on unseen seeds across eight training runs; untrained, it never does. Eighteen games cannot separate the runs or two teachers; a second round on the trained student&rsquo;s own states gives 4 and 0 exits; and after training the confidence threshold that opened the gate no longer applies. We also report that the test set of the earlier paper repeats questions (440 of its 600 command questions are distinct), and give its main numbers on distinct questions. Code, prompts and records are released.</p>
+
+      <h2 class="sub">Earlier paper</h2>
+      <p class="abstract">Gian Luca Bailo. <a href="https://arxiv.org/abs/2610.09683">System Switch: When Should a Fast Decision Model Stop and Think?</a> arXiv:2610.09683, October 2026.</p>
+
+      <h2 class="sub">How to cite</h2>
+      <pre>@misc{bailo2026systemswitchii,
+  author    = {Bailo, Gian Luca},
+  title     = {System Switch II: What to Defer and What to Teach},
+  year      = {2026},
+  month     = nov,
+  publisher = {Zenodo},
+  note      = {Preprint},
+  doi       = {10.5281/zenodo.24686871},
+  url       = {https://doi.org/10.5281/zenodo.24686871}
+}</pre>
+    </article>
+  </main>
+
+  <footer>
+    <p>© 2026 Gian Luca Bailo · <a href="/">www.dexmac.com</a> · no cookies</p>
+  </footer>
+
+  <script src="../../script.js"></script>
+  <!-- Visit counter: GoatCounter, no cookies, no personal data -->
+  <script data-goatcounter="https://dexmac.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
